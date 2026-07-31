@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Bank - Staff Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo" onclick="location.href='index.html'">
+      <span>🏦</span> Child Bank
+    </div>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="view active">
+    <div class="dashboard">
+      <div class="header">
+        <div>
+          <h2>Staff Vault <span class="chain-badge">⛓ Blockchain</span></h2>
+          <div class="info">Logged in as Staff: <strong>syedusman123</strong></div>
+        </div>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="balance-card">
+        <div class="label">Child Bank Staff Vault</div>
+        <div class="amount">∞</div>
+        <div class="sub">Unlimited reserves • Trade stocks & add new companies</div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>💰 Deposit</h3>
+          <input type="number" id="deposit-amount" placeholder="Amount" min="1">
+          <input type="text" id="deposit-note" placeholder="Note (optional)">
+          <button class="btn" onclick="staffDeposit()">Deposit</button>
+        </div>
+        <div class="panel">
+          <h3>💸 Withdraw</h3>
+          <input type="number" id="withdraw-amount" placeholder="Amount" min="1">
+          <input type="text" id="withdraw-note" placeholder="Note (optional)">
+          <button class="btn" onclick="staffWithdraw()">Withdraw</button>
+        </div>
+        <div class="panel">
+          <h3>🔄 Transfer to Account</h3>
+          <input type="text" id="transfer-to" placeholder="Recipient Account Number">
+          <input type="number" id="transfer-amount" placeholder="Amount" min="1">
+          <input type="text" id="transfer-note" placeholder="Note (optional)">
+          <button class="btn" onclick="staffTransfer()">Transfer</button>
+        </div>
+        <div class="panel">
+          <h3>📈 Add New Stock Company</h3>
+          <input type="text" id="new-stock-symbol" placeholder="Symbol (e.g. TESLA)" maxlength="6">
+          <input type="text" id="new-stock-name" placeholder="Company Name">
+          <input type="number" id="new-stock-price" placeholder="Starting Price" min="1" step="0.01">
+          <button class="btn" onclick="addNewStock()">Add Stock</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>⛓ Full Blockchain Ledger</h3>
+        <div class="tx-list" id="staff-tx-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

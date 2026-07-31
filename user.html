@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Bank - My Account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo" onclick="location.href='index.html'">
+      <span>🏦</span> Child Bank
+    </div>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="view active">
+    <div class="dashboard">
+      <div class="header">
+        <div>
+          <h2>My Account <span class="chain-badge">⛓ Blockchain</span></h2>
+          <div class="info">Account: <strong id="user-account-display"></strong> • <span id="user-name-display"></span></div>
+        </div>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="balance-card">
+        <div class="label">Your Balance</div>
+        <div class="amount" id="user-balance">0 CB</div>
+        <div class="sub">Transfer CB to any other person online</div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <h3>🔄 Transfer CB to Another Person</h3>
+          <input type="text" id="user-transfer-to" placeholder="Recipient Account Number">
+          <input type="number" id="user-transfer-amount" placeholder="Amount" min="1">
+          <input type="text" id="user-transfer-note" placeholder="Note (optional)">
+          <button class="btn" onclick="userTransfer()">Send Money</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>📜 Your Transaction History</h3>
+        <div class="tx-list" id="user-tx-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

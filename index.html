@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Bank - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo" onclick="location.href='index.html'">
+      <span>🏦</span> Child Bank
+    </div>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="view active">
+    <div class="hero">
+      <h1>Welcome to <span>Child Bank</span></h1>
+      <p>Secure online banking + Stock Market system. Create account & get <strong>500 CB</strong> free bonus. Transfer money person-to-person and trade stocks with live graphs.</p>
+      <div class="hero-btns">
+        <a href="login.html" class="btn">Create Account</a>
+        <a href="about.html" class="btn btn-outline">How it Works</a>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <div class="icon">🔐</div>
+        <h3>Create Own Account</h3>
+        <p>Register with any account number and instantly receive 500 CB welcome bonus.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🔄</div>
+        <h3>Person to Person Transfer</h3>
+        <p>Send CB to any other account online – one device to another device.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">📈</div>
+        <h3>Live Stock Market</h3>
+        <p>Trade stocks with real-time price changes and live graphs. Staff can add new companies.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">⛓</div>
+        <h3>Blockchain Ledger</h3>
+        <p>Every transaction is permanently recorded with hash on the blockchain.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

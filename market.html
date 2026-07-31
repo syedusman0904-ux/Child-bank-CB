@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Child Bank - Stock Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar">
+    <div class="nav-logo" onclick="location.href='index.html'">
+      <span>🏦</span> Child Bank
+    </div>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="view active">
+    <div class="dashboard">
+      <div class="header">
+        <div>
+          <h2>Stock Market <span class="chain-badge">📈 Live Graphs</span></h2>
+          <div class="info">Prices update every 4 seconds</div>
+        </div>
+        <div style="text-align:right;">
+          <div style="font-size:0.9rem; color:rgba(255,255,255,0.6);">Your Balance</div>
+          <div id="market-balance" style="font-size:1.5rem; font-weight:600; color:#00cec9;">0 CB</div>
+        </div>
+      </div>
+
+      <div class="grid" id="stocks-grid"></div>
+
+      <div class="panel" style="margin-top:24px;">
+        <h3>📂 Your Portfolio</h3>
+        <div id="portfolio-list" class="tx-list">
+          <div class="empty">You don't own any stocks yet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
